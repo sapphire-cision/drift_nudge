@@ -1,0 +1,16 @@
+# Real configs: copy from the *.example.json files
+config.json
+drift_config.json
+
+# Runtime data (written next to the scripts in the install folder)
+drift.db
+samples.csv
+state.json
+invocations.log
+launchd_*.err
+weekly/
+
+# Build and tooling
+drift_nudge_launcher
+__pycache__/
+.pytest_cache/

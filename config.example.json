@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to config.json. Used by session_check.py. Partner texting stays off until enabled is true and the placeholders are replaced.",
+  "no_session_days": 2,
+  "partner": {
+    "enabled": false,
+    "name": "PARTNER_NAME",
+    "handle": "PARTNER_PHONE_OR_APPLE_ID_EMAIL",
+    "message": "Hi {name}, automated accountability ping: no focus session in {days} days. Maybe check in?"
+  }
+}

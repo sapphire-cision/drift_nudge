@@ -1,0 +1,36 @@
+{
+  "_comment": "Copy to drift_config.json and replace the example buckets with your own. Buckets are matched top to bottom; first match wins. drift=true buckets count toward drift streaks. The .example domains and com.example app ids are placeholders.",
+  "buckets": [
+    {"name": "video", "drift": true,
+     "domains": ["video.example"],
+     "apps": ["com.example.VideoApp"]},
+    {"name": "social", "drift": true,
+     "domains": ["social.example"],
+     "apps": ["com.example.SocialApp"]},
+    {"name": "news", "drift": true,
+     "domains": ["news.example"],
+     "apps": ["com.example.NewsApp"]},
+    {"name": "search", "drift": false,
+     "url_contains": ["search.example/search"]},
+    {"name": "work", "drift": false,
+     "domains": ["docs.example"],
+     "apps": ["com.apple.TextEdit"]}
+  ],
+  "device_names": {"mac": "this mac", "synced": "synced safari",
+                   "remote:DEVICE01": "phone", "remote:DEVICE02": "watch"},
+  "streak_gap_min": 8,
+  "level1_min": 10,
+  "level2_min": 20,
+  "repeat_min": 15,
+  "late_night_start_hour": 23,
+  "late_night_end_hour": 5,
+  "late_night_factor": 0.5,
+  "binge_patterns": [
+    {"name": "video clips", "url_contains": "video.example/clips/", "count": 4, "window_min": 10}
+  ],
+  "search_spiral_queries": 8,
+  "search_spiral_window_min": 30,
+  "idle_skip_min": 30,
+  "morning_prompt_hours": [7, 12],
+  "dialog_timeout_sec": 600
+}
